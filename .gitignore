@@ -1,0 +1,5 @@
+metadata.csv
+cleaned_metadata_sample.csv
+__pycache__/
+.ipynb_checkpoints/
+venv
